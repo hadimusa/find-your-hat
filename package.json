@@ -1,0 +1,24 @@
+{
+  "name": "find-your-hat",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hadimusa/find-your-hat.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/hadimusa/find-your-hat/issues"
+  },
+  "homepage": "https://github.com/hadimusa/find-your-hat#readme",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
